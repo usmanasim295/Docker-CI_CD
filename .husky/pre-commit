@@ -1,0 +1,13 @@
+npm run lint
+
+# Lint fix
+npm run lint:fix
+
+npm run format
+
+# Format check
+npm run format:check
+
+# Type check
+npm run type-check
+
